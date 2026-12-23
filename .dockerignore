@@ -1,0 +1,5 @@
+*
+!Dockerfile
+!requirements-services.txt
+!api_service.py
+!analysis_service.py
